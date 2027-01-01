@@ -5,11 +5,11 @@ Download the Gargoyle POTA App 30-day Trials for Windows and Android.
 The Trial starts when first opened. After 30 days, app-controlled
 transmitting is disabled; receiving and logging remain available.
 
-## Windows: RC4 Trial
+## Windows: RC5 Trial
 
-- [Download the Windows x64 installer](https://github.com/ChrisG333/GargoylesGear-Downloads/releases/download/trial-2026.12.29/Gargoyle-POTA-APP-RC4-Trial.exe)
-- [Windows corresponding source code](https://1drv.ms/u/c/6070fcfe84f9a883/IQD4iHDZlXlbQ6Yi1SiNNos5AUN3vEYxqQ5tYy0UE0nUe3U?e=WjK1qm)
-- SHA-256: `48D707636E8447217F29E18176C54F67E8FED29BEFA5F39261647787151D35D4`
+- [Download the Windows x64 installer](https://github.com/ChrisG333/GargoylesGear-Downloads/releases/download/trial-2026.12.29/Gargoyle-POTA-APP-RC5-Trial.exe)
+- [Windows corresponding source code](https://github.com/ChrisG333/GargoylesGear-Downloads/releases/download/trial-2026.12.29/Gargoyle-POTA-APP-RC5-Trial-Source.zip)
+- SHA-256: `DC55AEE6F03B3BCAA2F8754D15879308C6C6146BDAD0B13FC1B3ED1D96A0E9CD`
 - Windows 10 version 2004 or later and the x64 .NET 10 Desktop Runtime are
   required. The installer offers to download the runtime if it is missing.
 - The Windows installer is unsigned and may trigger a security warning.
