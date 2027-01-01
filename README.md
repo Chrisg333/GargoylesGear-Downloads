@@ -16,7 +16,7 @@ transmitting is disabled; receiving and logging remain available.
 
 ## Android: 0.40-trial
 
-- [Download the Android APK](https://github.com/ChrisG333/GargoylesGear-Downloads/releases/download/trial-2026.12.29/app-trial.apk)
+- [Download the Android APK](https://github.com/ChrisG333/GargoylesGear-Downloads/releases/latest/download/Gargoyle-POTA-App-Android-Trial.apk)
 - SHA-256: `A6A55008038C9014935F24AD55B697CFF467F47D0FAE972DD677DB543B06DBB8`
 - Android 8.0 or later is required. Installing an APK downloaded outside
   Google Play may require permission to install unknown apps.
