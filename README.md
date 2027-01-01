@@ -7,8 +7,8 @@ transmitting is disabled; receiving and logging remain available.
 
 ## Windows: RC5 Trial
 
-- [Download the Windows x64 installer](https://github.com/ChrisG333/GargoylesGear-Downloads/releases/download/trial-2026.12.29/Gargoyle-POTA-APP-RC5-Trial.exe)
-- [Windows corresponding source code](https://github.com/ChrisG333/GargoylesGear-Downloads/releases/download/trial-2026.12.29/Gargoyle-POTA-APP-RC5-Trial-Source.zip)
+- [Download the Windows x64 installer](https://github.com/ChrisG333/GargoylesGear-Downloads/releases/latest/download/Gargoyle-POTA-App-Windows-Trial.exe)
+- [Windows corresponding source code](https://github.com/ChrisG333/GargoylesGear-Downloads/releases/latest/download/Gargoyle-POTA-App-Windows-Trial-Source.zip)
 - SHA-256: `DC55AEE6F03B3BCAA2F8754D15879308C6C6146BDAD0B13FC1B3ED1D96A0E9CD`
 - Windows 10 version 2004 or later and the x64 .NET 10 Desktop Runtime are
   required. The installer offers to download the runtime if it is missing.
